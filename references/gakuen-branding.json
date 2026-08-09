@@ -1,0 +1,222 @@
+{
+  "branding": {
+    "colorScheme": "light",
+    "fonts": [
+      {
+        "family": "IBM Plex Sans JP",
+        "role": "body"
+      },
+      {
+        "family": "Poppins",
+        "role": "unknown"
+      }
+    ],
+    "colors": {
+      "primary": "#F39800",
+      "secondary": "#007AFF",
+      "accent": "#FF7600",
+      "background": "#FFFFFF",
+      "textPrimary": "#000000",
+      "link": "#FF7600"
+    },
+    "typography": {
+      "fontFamilies": {
+        "primary": "IBM Plex Sans JP",
+        "heading": "IBM Plex Sans JP"
+      },
+      "fontStacks": {
+        "heading": [
+          "IBM Plex Sans JP",
+          "sans-serif"
+        ],
+        "body": [
+          "IBM Plex Sans JP",
+          "sans-serif"
+        ],
+        "paragraph": [
+          "IBM Plex Sans JP",
+          "sans-serif"
+        ]
+      },
+      "fontSizes": {
+        "h1": "6.25px",
+        "h2": "6.25px",
+        "body": "6.25px"
+      }
+    },
+    "spacing": {
+      "baseUnit": 4,
+      "borderRadius": "4px"
+    },
+    "components": {
+      "buttonPrimary": {
+        "background": "transparent",
+        "textColor": "#000000",
+        "borderColor": "#FFFFFF",
+        "borderRadius": "43.8857px",
+        "borderRadiusCorners": {
+          "topLeft": "0px",
+          "topRight": "43.8857px",
+          "bottomRight": "0px",
+          "bottomLeft": "43.8857px"
+        },
+        "shadow": "none"
+      }
+    },
+    "images": {
+      "logo": "https://gakuen.idolmaster-official.jp/assets/img/common/logo_color_w.png",
+      "favicon": "https://gakuen.idolmaster-official.jp/assets/img/favicon.ico",
+      "ogImage": "https://gakuen.idolmaster-official.jp/assets/img/ogp.png?date=0516",
+      "logoHref": "https://gakuen.idolmaster-official.jp/",
+      "logoAlt": "学園アイドルマスター"
+    },
+    "__llm_logo_reasoning": {
+      "selectedIndex": 0,
+      "reasoning": "Selected #0 because it is visible, located in the header, links to the homepage, and matches the brand name '学園アイドルマスター'.",
+      "confidence": 0.95,
+      "source": "llm"
+    },
+    "__llm_button_reasoning": {
+      "primary": {
+        "index": 0,
+        "text": "Join",
+        "reasoning": "The 'Join' button is likely the primary CTA due to its action-oriented text, suggesting user engagement or sign-up, which is typically a primary action on such sites."
+      },
+      "secondary": {
+        "index": 2,
+        "text": "MORE",
+        "reasoning": "The 'MORE' button with a distinct border color (#F39800) serves as a secondary action, providing additional information or navigation without being the main focus."
+      },
+      "confidence": 0.85
+    },
+    "personality": {
+      "tone": "playful",
+      "energy": "high",
+      "targetAudience": "fans of idol-themed entertainment"
+    },
+    "designSystem": {
+      "framework": "custom",
+      "componentLibrary": ""
+    },
+    "confidence": {
+      "buttons": 0.85,
+      "colors": 0.9,
+      "overall": 0.875
+    },
+    "__llm_metadata": {
+      "logoSelection": {
+        "llmCalled": true,
+        "llmSucceeded": true,
+        "finalSource": "llm",
+        "rawLogoSelection": {
+          "selectedLogoIndex": 0,
+          "selectedLogoReasoning": "Selected #0 because it is visible, located in the header, links to the homepage, and matches the brand name '学園アイドルマスター'.",
+          "confidence": 0.95
+        }
+      },
+      "buttonClassification": {
+        "llmCalled": true,
+        "llmSucceeded": true
+      }
+    }
+  },
+  "metadata": {
+    "twitter:card": "summary_large_image",
+    "og:site_name": "学園アイドルマスター（学マス）｜君と出会い、夢に翔ける",
+    "viewport": "width=device-width",
+    "og:description": "―君と出会い、夢に翔ける―歌とダンスが上手くなるアイドル育成シミュレーション！『アイドルマスター』シリーズ完全新作スマホゲーム『学マス』好評配信中！",
+    "og:type": "website",
+    "robots": "max-image-preview:large",
+    "ogTitle": "学園アイドルマスター（学マス）｜君と出会い、夢に翔ける",
+    "generator": "WordPress 7.0.2",
+    "description": "―君と出会い、夢に翔ける―歌とダンスが上手くなるアイドル育成シミュレーション！『アイドルマスター』シリーズ完全新作スマホゲーム『学マス』好評配信中！",
+    "ogUrl": "https://gakuen.idolmaster-official.jp/",
+    "ogDescription": "―君と出会い、夢に翔ける―歌とダンスが上手くなるアイドル育成シミュレーション！『アイドルマスター』シリーズ完全新作スマホゲーム『学マス』好評配信中！",
+    "twitter:description": "―君と出会い、夢に翔ける―歌とダンスが上手くなるアイドル育成シミュレーション！『アイドルマスター』シリーズ完全新作スマホゲーム『学マス』好評配信中！",
+    "twitter:image": "https://gakuen.idolmaster-official.jp/assets/img/ogp.png?date=0516",
+    "og:title": "学園アイドルマスター（学マス）｜君と出会い、夢に翔ける",
+    "og:url": "https://gakuen.idolmaster-official.jp/",
+    "language": "ja",
+    "twitter:url": "https://gakuen.idolmaster-official.jp/",
+    "title": "学園アイドルマスター（学マス）｜君と出会い、夢に翔ける",
+    "og:image": "https://gakuen.idolmaster-official.jp/assets/img/ogp.png?date=0516",
+    "twitter:title": "学園アイドルマスター（学マス）｜君と出会い、夢に翔ける",
+    "ogSiteName": "学園アイドルマスター（学マス）｜君と出会い、夢に翔ける",
+    "ogImage": "https://gakuen.idolmaster-official.jp/assets/img/ogp.png?date=0516",
+    "favicon": "https://gakuen.idolmaster-official.jp/assets/img/favicon.ico",
+    "scrapeId": "019fe57c-8369-723d-980c-25ddbfe26f6c",
+    "sourceURL": "https://gakuen.idolmaster-official.jp/",
+    "url": "https://gakuen.idolmaster-official.jp/",
+    "statusCode": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "timezone": "America/New_York",
+    "proxyUsed": "basic",
+    "indexId": "192e90ff-0527-4571-b4a5-3a3d66e34fec",
+    "creditsUsed": 1,
+    "concurrencyLimited": false
+  },
+  "images": [
+    "https://gakuen.idolmaster-official.jp/assets/img/header/icon_x.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/common/logo_text_or.svg",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/movie/bg_text_pc.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/mv/copy.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/nav/bg_nav_4.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/info/bnr/bnr_imas_asobinote.png",
+    "https://img.youtube.com/vi/Ad5vt0-sVeg/maxresdefault.jpg",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/intro/pic_1.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/info/bnr/bnr_imas_channel.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/header/icon_youtube.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/nav/bg_nav_5_pc.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/movie/bg_text.png",
+    "https://img.youtube.com/vi/Qv9FmxAqciw/maxresdefault.jpg",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/mv/copy_pc.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/bnr/bnr_discord.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/info/bnr/bnr_imas_official_label.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/nav/bg_nav_3_pc.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/header/icon_discord.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/nav/bg_nav_5.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/bnr/bnr_dmm.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/common/btn_store_google_open.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/bnr/bnr_2nd-anv.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/chara/saki/chara.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/common/arrow.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/common/btn_store_apple_open.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/common/bg_logo.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/bnr/bnr_x.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/intro/bg_text.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/bnr/bnr_terms-of-cheering-ad.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/common/icon_close.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/chara/bg.jpg",
+    "https://gakuen.idolmaster-official.jp/assets/img/common/knob.svg",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/info/btn_line.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/sns/bg_text_pc.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/common/icon_app.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/common/btn_store_dmm.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/common/logo_color_w.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/common/logo_text.svg",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/nav/bg_nav_1.png",
+    "https://www.bandainamcoent.co.jp/common/include/products/img/groupLogo.svg",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/bnr/bnr_stoory-of-reiris.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/sns/icon_discord.png",
+    "https://img.youtube.com/vi/oO3srCStpXU/maxresdefault.jpg",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/info/btn_x.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/common/qr.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/road/top-btn.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/nav/bg_nav_3.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/mv/mv_img.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/info/btn_facebook.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/bnr/bg_text.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/info/bnr/bnr_imas_portal.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/fix.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/intro/pic_1_pc.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/nav/bg_nav_1_pc.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/sns/icon_x.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/bnr/bnr_inst.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/nav/bg_nav_2_pc.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/top/bnr/bnr_asari.png",
+    "https://img.youtube.com/vi/JneM4Ny2VtQ/maxresdefault.jpg",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/nav/bg_nav_2.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/nav/bg_nav_4_pc.png",
+    "https://gakuen.idolmaster-official.jp/assets/img/footer/info/bnr/bnr_gakuenradio.png"
+  ]
+}
